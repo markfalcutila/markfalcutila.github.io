@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mark Joseph Falcutila — Fullstack Developer</title>
+<meta name="description" content="Mark Joseph Falcutila — Fullstack Developer building enterprise web applications, REST APIs and real-time microservices for banking, healthcare and gaming platforms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="brand"><span class="status-dot"></span>mjf<span style="color:var(--text-dim)">.dev</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">menu</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about"><span class="method get">GET</span>/about</a>
+      <a href="#stack"><span class="method get">GET</span>/stack</a>
+      <a href="#experience"><span class="method get">GET</span>/experience</a>
+      <a href="#projects"><span class="method get">GET</span>/projects</a>
+      <a href="#contact"><span class="method post">POST</span>/contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">fullstack developer</div>
+      <h1>Mark Joseph<br>Falcutila<span>.</span></h1>
+      <p class="lede">I build enterprise web applications, REST APIs, and real-time microservices — across banking, healthcare, and gaming platforms. 4+ years turning complex backend systems into products people rely on.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="./resume.pdf" download>Download Resume</a>
+        <a class="btn btn-ghost" href="https://github.com/markfalcutila" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mark-joseph-falcutila-526a82220/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="terminal fade">
+      <div class="terminal-bar"><span></span><span></span><span></span><div class="path">GET /developer</div></div>
+      <div class="terminal-body">
+        <div class="line-req"><span class="m">200 OK</span> · 42ms</div>
+        <pre>{
+  <span class="k">"name"</span>: <span class="s">"Mark Joseph Falcutila"</span>,
+  <span class="k">"role"</span>: <span class="s">"Fullstack Developer"</span>,
+  <span class="k">"location"</span>: <span class="s">"Pasig City, PH"</span>,
+  <span class="k">"experience"</span>: <span class="s">"4+ years"</span>,
+  <span class="k">"focus"</span>: [
+    <span class="s">"REST APIs"</span>, <span class="s">"microservices"</span>,
+    <span class="s">"enterprise systems"</span>
+  ],
+  <span class="k">"industries"</span>: [
+    <span class="s">"banking"</span>, <span class="s">"healthcare"</span>, <span class="s">"gaming"</span>
+  ],
+  <span class="k">"status"</span>: <span class="s">"open_to_work"</span><span class="cursor"></span>
+}</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="fade">
+      <div class="eyebrow">about</div>
+      <h2 class="section-title">Backend-minded, frontend-fluent.</h2>
+      <p>I'm a fullstack developer with <strong>4+ years</strong> of experience shipping production systems — from banking API gateways processing real transactions, to laboratory platforms used by hospitals, to real-time gaming backends.</p>
+      <p>My core strength is <strong>backend and API architecture</strong> — designing REST and GraphQL services, wiring up microservices with message queues and caching, and keeping databases fast under load. I pair that with solid frontend work in Angular, React, and Vue, so I can own a feature end to end.</p>
+      <p>Currently building enterprise gaming platform infrastructure at <strong>Skytech Solution Inc.</strong>, after two years deep in payments and banking integrations.</p>
+    </div>
+    <div class="stats fade">
+      <div class="stat"><div class="num">4+</div><div class="label">Years Experience</div></div>
+      <div class="stat"><div class="num">10+</div><div class="label">Enterprise Projects</div></div>
+      <div class="stat"><div class="num">20+</div><div class="label">Technologies</div></div>
+      <div class="stat"><div class="num">3</div><div class="label">Industries — Banking, Health, Gaming</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="eyebrow fade">stack</div>
+    <h2 class="section-title fade">Tools I reach for.</h2>
+    <div class="stack-grid">
+      <div class="stack-card fade">
+        <h4>Frontend</h4>
+        <div class="tag-list">
+          <span class="tag">Angular</span><span class="tag">React</span><span class="tag">Vue.js</span>
+          <span class="tag">TypeScript</span><span class="tag">Flutter / Dart</span><span class="tag">HTML5 / CSS / SCSS</span>
+          <span class="tag">Bootstrap</span>
+        </div>
+      </div>
+      <div class="stack-card fade">
+        <h4>Backend</h4>
+        <div class="tag-list">
+          <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">NestJS</span>
+          <span class="tag">Python / Flask</span><span class="tag">Spring Boot</span><span class="tag">ASP.NET Core</span>
+        </div>
+      </div>
+      <div class="stack-card fade">
+        <h4>APIs &amp; Messaging</h4>
+        <div class="tag-list">
+          <span class="tag">REST</span><span class="tag">GraphQL</span><span class="tag">Microservices</span>
+          <span class="tag">RabbitMQ</span><span class="tag">SignalR</span>
+        </div>
+      </div>
+      <div class="stack-card fade">
+        <h4>Data</h4>
+        <div class="tag-list">
+          <span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Redis</span>
+        </div>
+      </div>
+      <div class="stack-card fade">
+        <h4>Cloud &amp; DevOps</h4>
+        <div class="tag-list">
+          <span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Linux</span>
+        </div>
+      </div>
+      <div class="stack-card fade">
+        <h4>Tools</h4>
+        <div class="tag-list">
+          <span class="tag">Git / GitHub</span><span class="tag">Bitbucket / Jira</span><span class="tag">Postman</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow fade">experience</div>
+    <h2 class="section-title fade">Where I've worked.</h2>
+    <div class="timeline">
+
+      <div class="tl-item current fade">
+        <div class="tl-head"><h3>Full Stack Developer</h3><span class="company">Skytech Solution Inc.</span></div>
+        <div class="tl-date">July 2025 — Present</div>
+        <ul>
+          <li>Develop and maintain enterprise client-facing and back-office applications using Angular</li>
+          <li>Build scalable backend services in Java Spring Boot and ASP.NET Core within a microservices architecture</li>
+          <li>Develop RESTful APIs for market management, admin tools, and game processing</li>
+          <li>Implement Redis caching, RabbitMQ messaging, and SignalR for high-performance real-time data</li>
+          <li>Optimize MySQL queries and backend services for scalability</li>
+        </ul>
+      </div>
+
+      <div class="tl-item fade">
+        <div class="tl-head"><h3>Software Developer</h3><span class="company">Asenso Solutions Inc.</span></div>
+        <div class="tl-date">March 2024 — June 2025</div>
+        <ul>
+          <li>Developed enterprise banking solutions across web, API, and mobile platforms</li>
+          <li>Built RESTful APIs in Python Flask and Node.js for payments, eKYC, payroll, and mobile banking</li>
+          <li>Contributed to API Gateway services supporting ISO 20022, InstaPay, PESONet, QR payments, and merchant transactions</li>
+          <li>Developed React and Vue.js portals for payment management and transaction monitoring</li>
+          <li>Integrated secure banking APIs into the Asenso Mobile application</li>
+        </ul>
+      </div>
+
+      <div class="tl-item fade">
+        <div class="tl-head"><h3>Web Developer</h3><span class="company">TripodLink Global Solution Co.</span></div>
+        <div class="tl-date">Aug 2022 — Feb 2025</div>
+        <ul>
+          <li>Developed and maintained Laboratory Information Systems, patient portals, and client web apps</li>
+          <li>Built healthcare modules for billing, lab workflows, result verification, and reporting</li>
+          <li>Built frontend in Angular and backend services in Node.js, GraphQL, and MySQL</li>
+          <li>Integrated Hospital Information Systems and lab machine result processing</li>
+        </ul>
+      </div>
+
+      <div class="tl-item fade">
+        <div class="tl-head"><h3>Web Developer — Internship</h3><span class="company">TripodLink Global Solution Co.</span></div>
+        <div class="tl-date">Jan 2022 — Aug 2022</div>
+        <ul>
+          <li>Assisted in developing responsive web applications and client websites</li>
+          <li>Implemented UI components and took part in testing, debugging, and feature development</li>
+        </ul>
+      </div>
+
+      <div class="tl-item fade">
+        <div class="tl-head"><h3>Web Developer — Internship</h3><span class="company">Controtek Solution Inc.</span></div>
+        <div class="tl-date">May 2021 — June 2021</div>
+        <ul>
+          <li>Assisted in frontend development, website maintenance, and software testing for internal projects</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow fade">projects</div>
+    <h2 class="section-title fade">Featured work.</h2>
+    <div class="project-grid">
+
+      <div class="project-card fade">
+        <div class="project-top"><h3>Enterprise Online Gaming Platform</h3><span class="project-year">2025 — Present</span></div>
+        <p class="project-desc">Client-facing and back-office platform for an online gaming operator, running on a microservices architecture handling live game rounds, market management, and admin operations.</p>
+        <ul class="project-resp">
+          <li>Angular client &amp; back-office apps</li>
+          <li>Redis caching and session management</li>
+          <li>RabbitMQ + SignalR for real-time, event-driven processing</li>
+        </ul>
+        <div class="project-tags">
+          <span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">ASP.NET Core</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">SignalR</span><span class="tag">MySQL</span>
+        </div>
+        <div class="project-links"><span class="private">Enterprise project — code private</span></div>
+      </div>
+
+      <div class="project-card fade">
+        <div class="project-top"><h3>Banking API Gateway — ISO 20022 / ISO 8583</h3><span class="project-year">2024 — 2025</span></div>
+        <p class="project-desc">Payment gateway integrating rural banks with BancNet. Supports InstaPay, PESONet, QR payments, and ATM switching — currently in production use by RGBI.</p>
+        <ul class="project-resp">
+          <li>Banking APIs built on ISO 20022 standards</li>
+          <li>InstaPay, PESONet, QR payments, client onboarding, JWT auth</li>
+          <li>ISO 8583 integration for Channel Tech Inc. ATM switching</li>
+        </ul>
+        <div class="project-tags"><span class="tag">Python Flask</span><span class="tag">MySQL</span></div>
+        <div class="project-links"><span class="private">Enterprise / in production — code private</span></div>
+      </div>
+
+      <div class="project-card fade">
+        <div class="project-top"><h3>Laboratory Information System</h3><span class="project-year">2022 — 2024</span></div>
+        <p class="project-desc">Enterprise healthcare platform covering billing, lab workflows, microbiology, pathology, blood bank, and molecular services — integrated with hospital systems and lab devices.</p>
+        <ul class="project-resp">
+          <li>Angular frontend, Node.js + GraphQL backend</li>
+          <li>Hospital Information System integration, automated result processing</li>
+          <li>PDF report generation, SMS/email notifications</li>
+        </ul>
+        <div class="project-tags"><span class="tag">Angular</span><span class="tag">Node.js</span><span class="tag">GraphQL</span><span class="tag">MySQL</span></div>
+        <div class="project-links"><span class="private">Enterprise / healthcare client — code private</span></div>
+      </div>
+
+      <div class="project-card fade">
+        <div class="project-top"><h3>SideQuest Mobile App</h3><span class="project-year">2026</span></div>
+        <p class="project-desc">Mobile marketplace connecting employers with skilled workers for on-demand services, with in-app messaging and payments.</p>
+        <ul class="project-resp">
+          <li>PayMongo payment integration</li>
+          <li>In-app messaging</li>
+          <li>Architected for future eKYC verification &amp; credential validation</li>
+        </ul>
+        <div class="project-tags"><span class="tag">Flutter Dart</span><span class="tag">NestJS</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Docker</span></div>
+        <div class="project-links"><span class="private">In development</span></div>
+      </div>
+
+      <div class="project-card fade">
+        <div class="project-top"><h3>Inventory POS System</h3><span class="project-year">2025</span></div>
+        <p class="project-desc">POS system for small businesses like coffee shops, with inventory and sales tracking, Excel/PDF reporting, and email delivery via Gmail.</p>
+        <ul class="project-resp">
+          <li>Express + MySQL backend, AngularJS/TypeScript frontend</li>
+          <li>Excel/PDF report generation, delivered by email</li>
+          <li>Dockerized; low-stock SMS alerts via CI/CD in progress</li>
+        </ul>
+        <div class="project-tags"><span class="tag">Node.js / Express</span><span class="tag">AngularJS</span><span class="tag">MySQL</span><span class="tag">Docker</span></div>
+        <div class="project-links">
+          <a href="https://github.com/markfalcutila/Inventory_pos_system" target="_blank" rel="noopener">Backend →</a>
+          <a href="https://github.com/markfalcutila/Inventory-pos-system-frontend" target="_blank" rel="noopener">Frontend →</a>
+        </div>
+      </div>
+
+      <div class="project-card fade">
+        <div class="project-top"><h3>Hotel Booking System API</h3><span class="project-year">2025 — 2026</span></div>
+        <p class="project-desc">REST API for hotel reservations — room inventory, online booking, payment processing, email notifications, and cloud image management.</p>
+        <ul class="project-resp">
+          <li>Room inventory and booking API</li>
+          <li>PayMongo payment integration</li>
+          <li>Email notifications and cloud-based image management</li>
+        </ul>
+        <div class="project-tags"><span class="tag">NestJS</span><span class="tag">MySQL</span><span class="tag">PayMongo</span></div>
+        <div class="project-links"><span class="private">Code private</span></div>
+      </div>
+
+    </div>
+
+    <div class="subhead fade">// additional projects</div>
+    <div class="additional-grid">
+
+      <div class="mini-card fade">
+        <div class="mini-top"><h4>eKYC Advance AI — API Switch</h4><span class="mini-year">2024</span></div>
+        <p>ID OCR, forgery detection, liveness detection, and face comparison for mobile bank account registration.</p>
+        <div class="mini-tags"><span class="tag">Python Flask</span></div>
+      </div>
+
+      <div class="mini-card fade">
+        <div class="mini-top"><h4>RBGI Partner / Client Portal</h4><span class="mini-year">2024 — 2025</span></div>
+        <p>Transaction visibility for partners — InstaPay, PESONet, bills, e-loading — with filters, SOA access, and JWT-secured API credentials.</p>
+        <div class="mini-tags"><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">MySQL</span></div>
+      </div>
+
+      <div class="mini-card fade">
+        <div class="mini-top"><h4>Asenso PayConnect Dashboard</h4><span class="mini-year">2025</span></div>
+        <p>Reusable Vue/Quasar frontend template integrated with PayConnect microservices for merchant and transaction management.</p>
+        <div class="mini-tags"><span class="tag">Vue.js / Quasar</span><span class="tag">Spring Boot</span></div>
+      </div>
+
+      <div class="mini-card fade">
+        <div class="mini-top"><h4>Asenso Payroll Application</h4><span class="mini-year">2024</span></div>
+        <p>Role-based payroll system with Excel import, balance tracking, approval workflows, and multi-client support.</p>
+        <div class="mini-tags"><span class="tag">Python Flask</span><span class="tag">MariaDB</span></div>
+      </div>
+
+      <div class="mini-card fade">
+        <div class="mini-top"><h4>MVSM Mobile Deposit Collection</h4><span class="mini-year">2024</span></div>
+        <p>Android app for remote banking — deposits, balance inquiries, receipt printing — with VPN connectivity and device authentication.</p>
+        <div class="mini-tags"><span class="tag">Flutter Dart</span><span class="tag">Python Flask</span></div>
+      </div>
+
+      <div class="mini-card fade">
+        <div class="mini-top"><h4>Anyhow — Management Console</h4><span class="mini-year">2024</span></div>
+        <p>POS console syncing income across branches — user accounts, product management, discounts, and reporting.</p>
+        <div class="mini-tags"><span class="tag">Angular</span><span class="tag">Node.js</span><span class="tag">tRPC</span></div>
+      </div>
+
+      <div class="mini-card fade">
+        <div class="mini-top"><h4>AVFlex Mobile</h4><span class="mini-year">2025</span></div>
+        <p>Sign language learning app for students, with lessons from basic to advanced. Frontend-only thesis project.</p>
+        <div class="mini-tags"><span class="tag">Flutter Dart</span></div>
+        <a class="mini-link" href="https://github.com/markfalcutila/AVFlex-mobile" target="_blank" rel="noopener">github.com/AVFlex-mobile →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-panel fade">
+      <div>
+        <div class="eyebrow">contact</div>
+        <h2>Let's build something.</h2>
+        <p>Open to fullstack and backend roles. Fastest way to reach me is email — usually reply within a day.</p>
+      </div>
+      <div class="contact-list">
+        <a href="mailto:medinamark201@gmail.com"><span class="k">email</span><span>medinamark201@gmail.com</span><span class="arrow">↗</span></a>
+        <a href="https://www.linkedin.com/in/mark-joseph-falcutila-526a82220/" target="_blank" rel="noopener"><span class="k">linkedin</span><span>/in/mark-joseph-falcutila</span><span class="arrow">↗</span></a>
+        <a href="https://github.com/markfalcutila" target="_blank" rel="noopener"><span class="k">github</span><span>/markfalcutila</span><span class="arrow">↗</span></a>
+        <a href="tel:+639275734350"><span class="k">phone</span><span>+63 927 573 4350</span><span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>Designed &amp; built by Mark Joseph Falcutila · © 2026</footer>
+
+<script>
+  // mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
